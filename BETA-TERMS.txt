@@ -1,0 +1,15 @@
+TypeSure preview: terms of use
+
+Copyright (c) 2026 Mayank Baral. All rights reserved.
+
+1. The preview is free. You may install and use it on any Mac you own or control, at home or at work.
+2. Do not sell it, rent it or publish changed copies. To share it, send people to the download page:
+   https://github.com/mayank-devac/typesure-releases
+3. This is a temporary preview. It ends when an end date is announced on the download page, at least
+   30 days ahead. Later versions may have other terms or a price.
+4. The preview can have bugs. It comes "as is", without any warranty. As far as the law allows, the
+   author is not liable for damage or lost data that comes from using it.
+5. Open-source parts and the dictionary data keep their own licences, listed in
+   THIRD-PARTY-NOTICES.txt. Nothing here limits the rights those licences give you. The dictionary
+   file en.tspack contains CC BY-SA 4.0 data, and you may reuse it under that licence.
+6. What TypeSure reads and stores is described in PRIVACY.md on the download page.

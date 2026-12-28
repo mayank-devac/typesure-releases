@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="518" height="28" viewBox="0 0 518 28" role="img" aria-label="macOS 14 or later, Apple silicon, Works offline, No telemetry"
+     font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#FFFFFF">
+  <rect x="0" width="150" height="28" rx="14" fill="#3D5AFE"/>
+  <text x="75" y="19">macOS 14 or later</text>
+  <rect x="158" width="116" height="28" rx="14" fill="#3D5AFE"/>
+  <text x="216" y="19">Apple silicon</text>
+  <rect x="282" width="116" height="28" rx="14" fill="#3D5AFE"/>
+  <text x="340" y="19">Works offline</text>
+  <rect x="406" width="112" height="28" rx="14" fill="#3D5AFE"/>
+  <text x="462" y="19">No telemetry</text>
+</svg>
